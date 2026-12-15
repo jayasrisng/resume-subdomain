@@ -26,16 +26,14 @@
       margin: 0 0 1.5rem;
     }
     a { color: #244783; }
-    object {
+    .resume-preview {
       display: block;
       width: 100%;
-      height: 78vh;
+      height: auto;
       background: #fff;
       border: 1px solid #d9d6cf;
       box-sizing: border-box;
     }
-    object p { padding: 1rem; }
-    @media (max-width: 40rem) { object { display: none; } }
   </style>
 </head>
 <body>
@@ -45,9 +43,13 @@
       <a href="https://jayasrisng.com/files/jayasrisng_resume.pdf">Open résumé PDF</a>
       <a href="https://jayasrisng.com/">Portfolio</a>
     </nav>
-    <object data="https://jayasrisng.com/files/jayasrisng_resume.pdf#view=FitH" type="application/pdf" aria-label="Résumé preview">
-      <p>Use the PDF link above to read the résumé.</p>
-    </object>
+    <img
+      class="resume-preview"
+      src="https://jayasrisng.com/files/jayasrisng_resume-preview.png"
+      alt="Jayasri Guthula’s résumé. Open the PDF for selectable text and links."
+      width="1500"
+      height="2471"
+    >
   </main>
 </body>
 </html>
